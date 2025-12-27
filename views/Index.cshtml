@@ -1,0 +1,27 @@
+﻿@model List<CustomerListApp.Models.Customer>
+
+
+<h2>Customer List</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Balance</th>
+
+        </tr>
+        
+    </thead>
+    <tbody>
+        @foreach(var c in Model)
+        {
+            <tr>
+                <th>c.Name</th>
+                <th>c.Email</th>
+                <th>c.Balance</th>
+            </tr>
+        }
+       
+    </tbody>
+</table>
